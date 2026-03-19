@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Quest</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        canvas {
+            border: 2px solid #333;
+            border-radius: 8px;
+            image-rendering: pixelated;
+        }
+        #ui-overlay {
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 20px;
+            pointer-events: none;
+        }
+        .ui-box {
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="game"></canvas>
+    <div id="ui-overlay">
+        <div class="ui-box" id="inventory-ui">Inventory: 0/10</div>
+        <div class="ui-box" id="coins-ui">Coins: 0</div>
+        <div class="ui-box" id="multiplier-ui" style="color: #FFD700">x1.00</div>
+        <div class="ui-box" id="worker-ui" style="color: #88CC88"></div>
+        <div class="ui-box" id="location-ui">Zoo</div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
